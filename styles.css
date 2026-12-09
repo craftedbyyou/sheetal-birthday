@@ -13,8 +13,7 @@ body{background:#030504}
 body:before{background:linear-gradient(180deg,rgba(2,7,5,.16),rgba(2,9,6,.29) 48%,rgba(2,7,5,.22)),radial-gradient(ellipse at center,transparent 28%,rgba(0,0,0,.18) 100%),url('./assets/sheetal-eyes-background.png') center 46%/cover no-repeat}
 @media(max-width:700px){body{background:#030504}body:before{background:linear-gradient(180deg,rgba(2,7,5,.22),rgba(2,9,6,.36) 48%,rgba(2,7,5,.3)),radial-gradient(ellipse at center,transparent 20%,rgba(0,0,0,.22) 100%),url('./assets/sheetal-eyes-background.png') center 44%/cover no-repeat}}
 .bike-photo{height:auto;object-fit:contain}
-.route-emblem{position:relative;width:min(360px,86%);aspect-ratio:1;border:1px solid rgba(148,255,174,.26);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle,rgba(31,116,73,.13),rgba(5,17,13,.08) 66%,transparent 67%);box-shadow:0 0 75px rgba(57,223,125,.09),inset 0 0 45px rgba(116,255,161,.05)}.route-emblem:before,.route-emblem:after{content:"";position:absolute;inset:15px;border:1px dash
-ed rgba(140,255,171,.2);border-radius:50%}.route-emblem:after{inset:-12px;border-style:solid;border-color:rgba(140,255,171,.09)}.route-emblem svg{position:absolute;width:73%;height:61%;top:19%;overflow:visible}.route-emblem svg path{fill:none;stroke:#74f9a4;stroke-width:2.5;stroke-dasharray:5 7;opacity:.72}.route-emblem svg circle{fill:#d0ff91;filter:drop-shadow(0 0 6px #9dff8b)}.route-emblem strong{position:relative;margin-top:88px;text-align:center;color:#f0fff4;font:600 clamp(17px,2.2vw,23px)/1.08 'Playfair Display',serif;letter-spacing:.08em}.route-emblem strong em{color:#a4ff7c;font-style:normal}.emblem-star{position:absolute;top:12%;font-size:21px;color:#d5ff9d}.emblem-label,.emblem-model{position:absolute;font-size:8px;letter-spacing:.22em;color:#a4d7b7}.emblem-label{top:25%}.emblem-model{bottom:15%;font-size:7px;letter-spacing:.15em}.moving-bike-image{overflow:visible}.moving-bike{filter:drop-shadow(0 0 7px rgba(190,255,137,.72))}@media(max-width:800px){.route-emblem{width:min(310px,76%)}.route-emblem strong{margin-top:76px}.emblem-label{font-size:7px}}@media(max-width:480px){.route-emblem{width:min(270px,73%)}.route-emblem strong{font-size:17px;margin-top:70px}.emblem-model{font-size:6px}.note-one{top:6%}.note-two{bottom:6%}}
+.route-emblem{position:relative;width:min(360px,86%);aspect-ratio:1;border:1px solid rgba(148,255,174,.26);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle,rgba(31,116,73,.13),rgba(5,17,13,.08) 66%,transparent 67%);box-shadow:0 0 75px rgba(57,223,125,.09),inset 0 0 45px rgba(116,255,161,.05)}.route-emblem:before,.route-emblem:after{content:"";position:absolute;inset:15px;border:1px dashed rgba(140,255,171,.2);border-radius:50%}.route-emblem:after{inset:-12px;border-style:solid;border-color:rgba(140,255,171,.09)}.route-emblem svg{position:absolute;width:73%;height:61%;top:19%;overflow:visible}.route-emblem svg path{fill:none;stroke:#74f9a4;stroke-width:2.5;stroke-dasharray:5 7;opacity:.72}.route-emblem svg circle{fill:#d0ff91;filter:drop-shadow(0 0 6px #9dff8b)}.route-emblem strong{position:relative;margin-top:88px;text-align:center;color:#f0fff4;font:600 clamp(17px,2.2vw,23px)/1.08 'Playfair Display',serif;letter-spacing:.08em}.route-emblem strong em{color:#a4ff7c;font-style:normal}.emblem-star{position:absolute;top:12%;font-size:21px;color:#d5ff9d}.emblem-label,.emblem-model{position:absolute;font-size:8px;letter-spacing:.22em;color:#a4d7b7}.emblem-label{top:25%}.emblem-model{bottom:15%;font-size:7px;letter-spacing:.15em}.moving-bike-image{overflow:visible}.moving-bike{filter:drop-shadow(0 0 7px rgba(190,255,137,.72))}@media(max-width:800px){.route-emblem{width:min(310px,76%)}.route-emblem strong{margin-top:76px}.emblem-label{font-size:7px}}@media(max-width:480px){.route-emblem{width:min(270px,73%)}.route-emblem strong{font-size:17px;margin-top:70px}.emblem-model{font-size:6px}.note-one{top:6%}.note-two{bottom:6%}}
 .scroll-marker{filter:drop-shadow(0 0 7px rgba(141,255,132,.8));transition:transform .08s linear}.marker-pulse{fill:rgba(160,255,121,.08);stroke:#a8ff87;stroke-width:1;animation:marker-pulse 1.9s ease-out infinite}.marker-halo{fill:#102c1c;stroke:#efffc7;stroke-width:1.3}.marker-arrow{fill:#baff82;stroke:#efffc7;stroke-width:1;stroke-linejoin:round}.marker-center{fill:#fffde4}@keyframes marker-pulse{0%{r:8;opacity:.85}100%{r:20;opacity:0}}@media(prefers-reduced-motion:reduce){.marker-pulse{animation:none}}
 .marker-pulse{transform-box:fill-box;transform-origin:center}@keyframes marker-pulse{0%{transform:scale(.7);opacity:.9}100%{transform:scale(1.8);opacity:0}}
 .marker-pulse{r:21}.marker-halo{r:19;fill:rgba(7,20,13,.9);stroke:rgba(195,255,151,.85);stroke-width:1}.mini-motorcycle{stroke-linecap:round;stroke-linejoin:round}.moto-tire{fill:#06110d;stroke:#d3ff9c;stroke-width:1.6}.moto-rim{fill:#183b28;stroke:#79f0a0;stroke-width:1}.moto-frame,.moto-details{fill:none;stroke:#a9ffad;stroke-width:1.8}.moto-tank{fill:#9de970;stroke:#e7ffb9;stroke-width:1}.moto-seat{fill:#d8ffc2;stroke:#b5fa9a;stroke-width:1}.moto-engine{fill:#1a5035;stroke:#aaff98;stroke-width:1.1}.moto-lamp{fill:#fff1a6;filter:drop-shadow(0 0 3px #e6ff9b)}
@@ -195,4 +194,20 @@ ed rgba(140,255,171,.2);border-radius:50%}.route-emblem:after{inset:-12px;border
   color: #9cf5a8 !important;
 }
 
+/* Hunter 350 - responsive 3D viewer */
+.bike-viewer {
+  position: relative;
+  width: 100%;
+  height: clamp(320px, 55vw, 560px);
+  overflow: hidden;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
 
+#bikeCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: transparent !important;
+}
