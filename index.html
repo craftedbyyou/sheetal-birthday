@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07110e" />
+    <meta name="description" content="A birthday ride for Sheetal — dream big, ride far, shine bright." />
+    <title>Sheetal — The Road Is Yours ✦</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <svg id="roadmap" class="scroll-roadmap" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="routeGradient" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#baff8e"/><stop offset=".52" stop-color="#49e99a"/><stop offset="1" stop-color="#d0ff8e"/></linearGradient>
+        <filter id="routeGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <g id="routeLayer"></g>
+      <g id="scrollMarker" class="scroll-marker" aria-hidden="true">
+        <circle class="marker-pulse" cx="0" cy="0" r="17" />
+        <circle class="marker-halo" cx="0" cy="0" r="13" />
+        <g class="mini-motorcycle">
+          <circle class="moto-tire" cx="-15" cy="7" r="6.5"/><circle class="moto-tire" cx="15" cy="7" r="6.5"/>
+          <circle class="moto-rim" cx="-15" cy="7" r="3.7"/><circle class="moto-rim" cx="15" cy="7" r="3.7"/>
+          <path class="moto-frame" d="M-15 7L-6-3L2 7H-15L-9-8H2L15 7L10-5M2 7L8-5"/>
+          <path class="moto-tank" d="M-7-6Q-2-12 5-9L10-5 5-2H-5Z"/>
+          <path class="moto-seat" d="M-12-9H-6L-4-6H-11Z"/>
+          <path class="moto-engine" d="M-5-2L2-2L5 4H-4Z"/>
+          <path class="moto-details" d="M-10-8H-14M10-5L15 7M11-5L16-8M-3 9H5"/>
+          <circle class="moto-lamp" cx="15" cy="-5" r="1.7"/>
+        </g>
+      </g>
+    </svg>
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="For Sheetal">✦ <span>SHEETAL ON THE RISE</span></a>
+      <button class="sound-button" id="soundButton" type="button" aria-label="Play birthday chimes"><span class="sound-icon">♫</span><span class="sound-label">Sound off</span></button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> BIRTHDAY RIDE · CREATOR EDITION <span class="eyebrow-line"></span></p>
+          <div class="tiny-star star-a">✧</div><div class="tiny-star star-b">✦</div><div class="tiny-star star-c">✧</div>
+          <h1>The road is<br /><em>yours, Sheetal.</em><span class="title-sparkle"> ✦</span></h1>
+          <p class="hero-subtitle">Bike rides, bold dreams, and stories worth sharing.<br class="desktop-only" /> This year, let the whole world catch up with your light.</p>
+         <button class="primary-button" id="openSurprise" type="button">
+  <span>A Special Message for You</span>
+  <span class="button-arrow">↗</span>
+</button>
+          <p class="scroll-hint">Ride far. Dream bigger. Stay you. <span>↓</span></p>
+        </div>
+        <div class="hero-art biker-art" aria-label="A route map inspired by Sheetal’s rides">
+          <div class="hazel-halo"></div>
+          <div class="road-glow"></div>
+          <div class="route-emblem" aria-hidden="true"><span class="emblem-star">✦</span><span class="emblem-label">HER NEXT CHAPTER</span><svg viewBox="0 0 250 190"><path d="M38 22 C211 22 211 72 38 72 S38 122 211 122 S211 169 38 169"/><circle cx="38" cy="22" r="6"/><circle cx="38" cy="72" r="5"/><circle cx="211" cy="122" r="5"/><circle cx="38" cy="169" r="7"/></svg><strong>NO LIMITS.<br /><em>JUST HORIZONS.</em></strong><span class="emblem-model">HUNTER 350 · GRAPHITE GREY</span></div>
+          <div class="floating-note note-one">RIDE · RECORD · REPEAT</div><div class="floating-note note-two">Sapne bade se ✨</div>
+          <div class="hero-art-caption">her own lane.<br /><strong>her own legend.</strong></div>
+        </div>
+      </section>
+
+      <section class="wish-strip" aria-label="Birthday wishes">
+        <span>RIDE FAR</span><i>✦</i><span>CREATE LOUD</span><i>✦</i><span>DREAM VAST</span><i>✦</i><span>SHINE BRIGHT</span><i>✦</i><span>RIDE FAR</span>
+      </section>
+
+      <section class="memories section-wrap" id="memories">
+        <div class="section-heading">
+          <p class="eyebrow">A LIFE IN MOTION</p>
+          <h2>Her story. Her <em>horizon.</em></h2>
+          <p>Every ride can become a story. Every story can take her dream a little further.</p>
+        </div>
+        <div class="memory-grid">
+       <article class="memory-card memory-large">
+  <div class="memory-photo photo-sunset">
+    <img class="memory-image" src="assets/ride.png" alt="Favourite ride">
+    <span class="photo-label">ADD A FAVOURITE RIDE PHOTO</span>
+  </div>
+  <div class="memory-caption">
+    <span>01</span>
+    <p>a perfect sunrise</p>
+    <b>✦</b>
+  </div>
+</article>
+
+<article class="memory-card memory-offset">
+  <div class="memory-photo photo-bloom">
+    <img class="memory-image" src="assets/creator.png" alt="Creator photo">
+    <span class="photo-label">ADD A CREATOR PHOTO</span>
+  </div>
+  <div class="memory-caption">
+    <span>02</span>
+    <p>a nomad and cheerful girl</p>
+    <b>✦</b>
+  </div>
+</article>
+
+<article class="memory-card">
+  <div class="memory-photo photo-night">
+    <img class="memory-image" src="assets/dream.png" alt="Dream moment">
+    <span class="photo-label">ADD A DREAM-MOMENT PHOTO</span>
+  </div>
+  <div class="memory-caption">
+    <span>03</span>
+    <p>your favourite thing</p>
+    <b>✦</b>
+  </div>
+</article>>
+        </div>
+        <p class="photo-note">Picture spots are ready for her bike, her reels, and the moments that make her story hers.</p>
+      </section>
+<section class="bike-showcase section-wrap" id="hunter">
+  <div class="section-heading">
+    <p class="eyebrow">HER MACHINE · HER FREEDOM</p>
+    <h2>Meet your <em>Hunter 350 in 3D.</em></h2>
+    <p>Every road has a story. This one's hers.</p>
+  </div>
+
+  <div class="bike-viewer">
+    <canvas id="bikeCanvas"></canvas>
+    <div class="bike-viewer-label">ROYAL ENFIELD · HUNTER 350</div>
+    <div class="bike-viewer-hint">DRAG TO ROTATE · PINCH TO ZOOM</div>
+  </div>
+</section>
+      <section class="creator-section section-wrap" id="creator">
+        <div class="creator-panel"><div class="creator-copy"><p class="eyebrow">THE NEXT BIG THING</p><h2>Not waiting for a spotlight.<br /><em>Building your own.</em></h2><p>One ride. One vlog. One reel at a time. Sheetal’s got a big road ahead—and the guts to take it.</p><div class="creator-tags"><span>✦ BIKE LIFE</span><span>✦ YOUTUBE VLOGS</span><span>✦ INSTA REELS</span></div></div><div class="creator-stamp"><span>THE</span><strong>MAIN<br/>CHARACTER</strong><i>✦</i><small>ENERGY</small></div></div>
+      </section>
+
+      <section class="letter-section" id="letter">
+        <div class="letter-stars" aria-hidden="true">✦　✧　✦　✧　✦</div>
+        <article class="letter-card">
+          <div class="letter-top"><span>✦</span><p>A BIRTHDAY NOTE FOR THE ROAD</p><span>✦</span></div>
+          <button class="language-toggle" id="languageToggle" type="button">Read in English</button>
+          <h2>Sheetal,</h2>
+          <div id="letterHindi" lang="hi">
+            <p class="letter-lead">Tumhare sapne bade h, aur tumhara hausla unse bhi bada.</p>
+            <p>Bike pe ride ho, YouTube pe vlog, ya Insta pe reel—tum apni kahaani khud likh rahi ho. Apne andaaz mein chalti raho; ek din duniya tumhara naam bhi jaane gi.</p>
+            <p>Janamdin ki ghani saari shubhkaamnaayein. Agla saal tumhare liye naye raaste, badi khushiyaan aur dher saari kamyaabi leke aaye. Bas helmet pehen ke, dil khol ke, apne sapno ki taraf nikal pad!</p>
+          </div>
+          <div id="letterEnglish" hidden>
+            <p class="letter-lead">Your dreams are vast, and your courage is even bigger.</p>
+            <p>Whether you’re riding your bike, making a YouTube vlog, or creating an Instagram reel, you’re writing your own story. Keep moving in your own way—the day will come when the whole world knows your name.</p>
+            <p>Wishing you a very happy birthday. May the year ahead bring new roads, big joy, and all the success you’re working toward. Helmet on, heart open—ride toward those dreams!</p>
+          </div>
+          <div class="letter-signoff"><span>With lots of love,</span><strong>Your friend</strong><span class="signature-star">✧</span></div>
+          <div class="letter-flower">✺</div>
+        </article>
+      </section>
+
+      <section class="final-surprise section-wrap" id="surprise">
+        <p class="eyebrow">ONE LAST LITTLE THING</p>
+        <h2>Make a wish. Then <em>ride toward it.</em></h2>
+        <p>Close your eyes, picture that big dream, and tap below ✨</p>
+        <button class="wish-button" id="wishButton" type="button"><span class="wish-button-icon">✧</span> Send it to the stars</button>
+        <p class="wish-result" id="wishResult" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer><span>MADE FOR SHEETAL</span><span>✦</span><span>RIDE FAR · DREAM VAST · SHINE BRIGHT</span></footer>
+    <dialog class="surprise-dialog" id="surpriseDialog"><button class="dialog-close" id="closeDialog" aria-label="Close" type="button">×</button><div class="dialog-sparkle">✧</div><p class="eyebrow">YOUR NEXT CHAPTER STARTS NOW</p><h2>Big dreams.<br /><em>Full throttle.</em></h2><p>Keep the engine of your dreams running, Sheetal. Your story is going places—and we can’t wait to see where.</p><button class="primary-button" id="dialogDone" type="button">Let’s go <span>↗</span></button></dialog>
+   
+<!-- Special Message for Sheetal -->
+<div class="special-message-overlay" id="specialMessage">
+  <div class="special-message-card">
+    <button class="close-message" id="closeMessage" type="button">×</button>
+
+    <p class="message-label">A LITTLE SURPRISE · JUST FOR YOU</p>
+
+    <h2>Sheetal, ek baat kahun? ❤️</h2>
+
+    <div class="message-text">
+      <p>Actually Sheetal, maine tumhari awaaz suni hai. Bahut hi achhi aur pyari hai, bilkul kisi singer ki tarah. ❤️</p>
+
+      <p>Toh main soch raha tha ki kyun na tum singing mein bhi apna luck try karo.</p>
+
+      <p>Maine bhi kuch gaane likhe hain, thik-thak se 😅 Unmein se ek gaana tumhe bheja hai. Shayad tumhe pasand aaye.</p>
+
+      <p>Kya tum ise apni next reel mein gaa sakti ho? I genuinely believe ki is gaane ko tumse achha koi nahi gaa sakta.</p>
+
+      <p>Aur agar tumhari reel par is gaane ki wajah se views badhte hain, toh main tumhare liye aur bhi gaane likhunga. ❤️</p>
+
+      <p>So please, ek baar gaana sunna. Pasand aaye toh apni next reel mein use kar lena. 😊</p>
+
+<div class="song-player">
+  <p class="song-player-label">A SONG FROM MY HEART ♡</p>
+  <p class="song-title">A little something for you</p>
+  <audio controls preload="metadata">
+    <source src="./sheetal-song.wav" type="audio/wav">
+    Your browser does not support audio playback.
+  </audio>
+</div>
+
+    </div>
+
+    <p class="message-signature">— A little dream of mine 🤍</p>
+  </div>
+</div>
+ <script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="./bike-viewer.js"></script>
+<script src="./script.js?v=2"></script>
+  </body>
+
+</html>
